@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Reveeen Najm Portfolio</title>
+</head>
+
+<body>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<header>
+    <div class="profile-img">
+        <img src="Reveen.jpeg"></img>
+    </div>
+
+    <h1>Reveeen Najm</h1>
+    <p class="subtitle">Business IT Management Student</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Business Information Technology Management student passionate about 
+        data analytics and technology.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C++</div>
+        <div class="skill">SPSS</div>
+        <div class="skill">Time Management</div>
+        <div class="skill">Communication Skills</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">Entrepreneurship</div>
+        <div class="project">Web Programming</div>
+        <div class="project">Project Management</div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <p>
+        Rafik Hariri University (2022 - 2026)<br>
+        Bachelor in Business IT Management (Last Semester)
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+        Email: najemrk@students.rhu.edu.lb
+    </div>
+</section>
+
+<footer>
+    © 2026 Reveeen Najm
+</footer>
+
+<script>
+// SCROLL ANIMATION
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+    sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+            sec.classList.add("show");
+        }
+    });
+});
+</script>
+
+</body>
+</html>
